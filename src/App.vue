@@ -12,6 +12,7 @@ import TurnosView from './views/TurnosView.vue'
 import ContactoView from './views/ContactoView.vue'
 import ColegasView from './views/ColegasView.vue'
 import ServiciosView from './views/ServiciosView.vue'
+import AccessibilityMenu from './components/AccessibilityMenu.vue'
 
 const currentPath = ref(window.location.pathname)
 
@@ -55,4 +56,5 @@ onBeforeUnmount(() => window.removeEventListener('popstate', updatePath))
 
 <template>
   <component :is="currentView" v-bind="currentViewProps" />
+  <AccessibilityMenu />
 </template>
